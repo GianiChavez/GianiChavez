@@ -1,16 +1,16 @@
-## Hi there 👋
+# About Me
+My name is Giani Chavez. I graduated from the University of South Florida in May 2025 with a B.S. in Mechanical Engineering.
+I'm interested in test engineering, robotics, and embedded systems.
 
-<!--
-**GianiChavez/GianiChavez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## My Skills
+### PROGRAMMING: 
+C, Python, Linux, MATLAB, UML
+### CAD:
+SolidWorks
 
-Here are some ideas to get you started:
+## My Personal Interests:
+Tabletop Roleplaying, Virtual Reality, Game Development, Reading, Bass Guitar & Classical Guitar
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Favorite Book of 2025 So Far:
+Never Split the Difference by Chris Voss
+
